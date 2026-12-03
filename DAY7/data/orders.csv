@@ -1,0 +1,2 @@
+customer_name,item,qty,delivery_type,delivery_date,unit_price,discount,delivery_fee,total,notes
+Ravi,spiral notebook (200 pgs),2,home_delivery,24 Dec,85,0.0,40,210.0,

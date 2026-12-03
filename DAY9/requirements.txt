@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langgraph
+chromadb
+pydantic
+python-dotenv
+python-telegram-bot
+gspread
